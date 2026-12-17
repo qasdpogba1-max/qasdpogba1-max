@@ -1,4 +1,4 @@
-# Hi there, I'm [SILVANCE ONYANGO ODHIAMBO] 👋
+# Hi there, I'm SILVANCE ONYANGO ODHIAMBO👋
 
 ### Software Developer | Java & Python Enthusiast | AI & Web Systems
 
