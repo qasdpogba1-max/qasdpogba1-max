@@ -7,7 +7,7 @@ I build scalable software applications, interactive user interfaces, and intelli
 - 🔭 **Currently working on:** Full-stack web applications and AI-driven tools
 - 🌱 **Currently exploring:** Deep learning architectures, system design, and cloud deployment
 - 💬 **Ask me about:** Java, JavaFX, Python, React, and Machine Learning fundamentals
-- 📫 **How to reach me:** [your.email@example.com](mailto:your.email@example.com) | [LinkedIn](https://linkedin.com)
+- 📫 **How to reach me:** [qasdpogba1@gmail.com](mailto:your.email@example.com) | [LinkedIn](www.linkedin.com/in/qasd-pogba-6580323a8)
 
 ---
 
